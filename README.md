@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="mailto:mangiaficodante09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://www.linkedin.com/in/TU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/dantemangiafico"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Buenos%20Aires%2C%20AR-1f2937?style=for-the-badge&logo=googlemaps&logoColor=white"/>
 </p>
 
