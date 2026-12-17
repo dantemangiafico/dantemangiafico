@@ -26,7 +26,7 @@ and measuring risk with models that a business can actually trust and audit.
 | Project | What it does | Stack |
 |---|---|---|
 | [**recon-engine**](https://github.com/dantemangiafico/recon-engine) | Reconciles payment gateway, bank and billing data to detect revenue leakage. Catches **99.9%** of injected leakage on **100k** transactions, with a review queue prioritized by financial impact. | dbt · DuckDB · Python · Isolation Forest · Streamlit · CI |
-| [**chatbot**](https://github.com/dantemangiafico/NOMBRE-DEL-REPO) | My first AI chatbot: a Streamlit app that pulls real-time data from external APIs and answers questions in natural language. | Python · Streamlit · REST APIs |
+| [**Dante-Mangiafico---MangiAI **](https://github.com/dantemangiafico/NOMBRE-DEL-REPO) | My first AI chatbot: a Streamlit app that pulls real-time data from external APIs and answers questions in natural language. | Python · Streamlit · REST APIs |
 
 ---
 
