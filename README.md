@@ -15,7 +15,7 @@ I'm an **Information Systems for Organizations** student from Buenos Aires who e
 My focus is **analytics engineering for fintech**: building reliable data pipelines, reconciling money across systems,
 and measuring risk with models that a business can actually trust and audit.
 
-- 🎯 **Focus:** Analytics Engineering · Data Analytics · Fintech
+- 🎯 **Focus:** Analytics Engineering · Data Analytics · Fintech · AI PM
 - 🌱 **Currently learning:** dbt, data modeling, credit-risk analytics and ML for finance
 - 🤝 **Open to:** internships and junior roles in data / BI / analytics engineering
 
