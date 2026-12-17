@@ -26,7 +26,8 @@ and measuring risk with models that a business can actually trust and audit.
 | Project | What it does | Stack |
 |---|---|---|
 | [**recon-engine**](https://github.com/dantemangiafico/recon-engine) | Reconciles payment gateway, bank and billing data to detect revenue leakage. Catches **99.9%** of injected leakage on **100k** transactions, with a review queue prioritized by financial impact. | dbt · DuckDB · Python · Isolation Forest · Streamlit · CI |
-| [**Dante-Mangiafico---MangiAI **](https://github.com/dantemangiafico/NOMBRE-DEL-REPO) | My first AI chatbot: a Streamlit app that pulls real-time data from external APIs and answers questions in natural language. | Python · Streamlit · REST APIs |
+| [**credit-risk-vintage**](https://github.com/dantemangiafico/credit-risk-vintage) | Separates product vs macro effects in loan defaults with vintage analysis, and builds PD models validated out-of-time (**AUC 0.755**) with PSI/KS monitoring and an expected-value approval policy. | dbt · DuckDB · LightGBM · scikit-learn · Streamlit · CI |
+| [**MangiAI**](https://github.com/dantemangiafico/Dante-Mangiafico---MangiAI) | My first AI chatbot: a Streamlit app that pulls real-time data from external APIs and answers questions in natural language. | Python · Streamlit · REST APIs |
 
 ---
 
@@ -39,6 +40,7 @@ and measuring risk with models that a business can actually trust and audit.
 <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=lightgbm&logoColor=white"/>
 
 **Apps & Visualization**<br>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
@@ -52,13 +54,3 @@ and measuring risk with models that a business can actually trust and audit.
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white"/>
 
 ---
-
-### 💡 What I care about
-
-- **Trustworthy numbers:** tested data models, one definition per KPI, results that tie out to the ledger.
-- **Business impact first:** alerts ranked by money at stake, not by row count.
-- **Measuring, not guessing:** every model is evaluated against ground truth, out-of-time.
-
-<p align="center"><i>Always happy to talk about data, fintech or a good problem to solve. ✉️</i></p>
-
- 
