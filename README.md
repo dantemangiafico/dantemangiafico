@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Dante Mangiafico 👋</h1>
-<h3 align="center">Information Systems student · Aspiring Analytics Engineer · Fintech enthusiast</h3>
+<h3 align="center">Information Systems student · Aspiring Analytics Engineer · FinTech enthusiast</h3>
 
 <p align="center">
   <a href="mailto:mangiaficodante09@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
